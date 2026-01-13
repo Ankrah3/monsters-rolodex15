@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/monsters-rolodex/static/css/main.737b57cd.css",
-    "main.js": "/monsters-rolodex/static/js/main.00335a79.js",
-    "static/js/453.4dc8e10a.chunk.js": "/monsters-rolodex/static/js/453.4dc8e10a.chunk.js",
-    "index.html": "/monsters-rolodex/index.html",
-    "main.737b57cd.css.map": "/monsters-rolodex/static/css/main.737b57cd.css.map",
-    "main.00335a79.js.map": "/monsters-rolodex/static/js/main.00335a79.js.map",
-    "453.4dc8e10a.chunk.js.map": "/monsters-rolodex/static/js/453.4dc8e10a.chunk.js.map"
+    "main.css": "/monsters-rolodex15/static/css/main.737b57cd.css",
+    "main.js": "/monsters-rolodex15/static/js/main.e9319b5c.js",
+    "static/js/453.4dc8e10a.chunk.js": "/monsters-rolodex15/static/js/453.4dc8e10a.chunk.js",
+    "index.html": "/monsters-rolodex15/index.html",
+    "main.737b57cd.css.map": "/monsters-rolodex15/static/css/main.737b57cd.css.map",
+    "main.e9319b5c.js.map": "/monsters-rolodex15/static/js/main.e9319b5c.js.map",
+    "453.4dc8e10a.chunk.js.map": "/monsters-rolodex15/static/js/453.4dc8e10a.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.737b57cd.css",
-    "static/js/main.00335a79.js"
+    "static/js/main.e9319b5c.js"
   ]
 }
